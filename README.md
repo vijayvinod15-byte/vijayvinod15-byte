@@ -8,10 +8,11 @@
 
 <p align="center">
   <a href="https://github.com/vijayvinod15-byte"><img src="https://komarev.com/ghpvc/?username=vijayvinod15-byte&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></a>
+  <a href="https://vijayvinod15-byte.github.io"><img src="https://img.shields.io/badge/Website-B93A3A?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/murugesanvijay"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:vijayvinod15@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-🌐 **My website:** https://vijayvinod15-byte.github.io
+
 I'm a Mechatronics and Cyber-Physical Systems Master's student at **Deggendorf Institute of Technology** 🇩🇪, living in Fürth, Germany. I come from mechanical engineering 🇮🇳 and have worked on embedded firmware for battery systems and on transmission assembly at Hindustan Aeronautics Limited ✈️. I like projects where mechanics, electronics and software meet: sensors, robots and the code that makes sense of them. Outside engineering, I'm a powerlifter 🏋️.
 
 ---

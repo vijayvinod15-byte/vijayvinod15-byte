@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/vijayvinod15-byte">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=Mechatronics+%26+Cyber-Physical+Systems+Engineer;IMU+%C2%B7+Sensor+Fusion+%C2%B7+Robotics;ROS2+%C2%B7+Embedded+Systems+%C2%B7+Simulation" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=Mechatronics+%26+Cyber-Physical+Systems+Engineer;Drones+%C2%B7+SLAM+%C2%B7+Sensor+Fusion;ROS2+%C2%B7+Embedded+Systems+%C2%B7+Simulation" alt="Typing intro" />
   </a>
 </p>
 
@@ -16,35 +16,19 @@ I'm a Mechatronics and Cyber-Physical Systems Master's student at **Deggendorf I
 
 ---
 
-### 🛸 Featured project: SLAM Quad, a drone that flies without GPS
+### 🛸 Featured project: [SLAM Quad](https://github.com/vijayvinod15-byte/slam-quad)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/status-in%20development-orange?style=for-the-badge" alt="Status" />
-  <img src="https://img.shields.io/badge/stage-Phase%200%20of%203-2F81F7?style=for-the-badge" alt="Stage" />
-  <img src="https://img.shields.io/badge/ROS2-Humble-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS2 Humble" />
-  <img src="https://img.shields.io/badge/ArduPilot-SITL-0B7FC7?style=for-the-badge" alt="ArduPilot" />
+<p>
+  <img src="https://img.shields.io/badge/status-in%20development-orange?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/ROS2-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS2" />
+  <img src="https://img.shields.io/badge/ArduPilot-SITL-0B7FC7?style=flat-square" alt="ArduPilot" />
 </p>
 
-> **An autonomous F450 quadcopter that navigates and maps where GPS is jammed, blocked or unavailable, and sees through darkness and smoke with thermal sensing.**
+**An autonomous F450 drone that navigates without GPS and sees through darkness and smoke.**
+🛡️ Defence · 🆘 Search & rescue · ⛏️ Underground · 🏭 Inspection
 
-<!-- When you add a picture to the repo, show it here:
-<p align="center"><img src="https://raw.githubusercontent.com/vijayvinod15-byte/slam-quad/main/docs/images/f450-sim.png" width="600" alt="F450 in Gazebo" /></p> -->
-
-GPS can be jammed, blocked by buildings or simply missing underground and indoors, and darkness and smoke blind normal cameras. I'm building a drone that navigates with **lidar SLAM**, switches to GPS when it's available, and detects people and objects with a **thermal camera**. Every step is proven **in simulation first** (ArduPilot SITL + Gazebo + ROS 2) and only then flown on the real F450.
-
-**Applications:**
-🛡️ Defence & security: navigation under GPS jamming, indoor and urban reconnaissance · 🆘 Search & rescue in collapsed buildings and disasters · 🔥 Firefighting · ⛏️ Tunnels, mines and underground mapping · 🏭 Industrial inspection: plants, tanks, bridges · 📦 Warehouse inventory · ☢️ Hazardous sites, where it's too dangerous to send people
-
-| Phase | Goal | Status |
-|:---:|---|:---:|
-| 0 | Simulation stack: ArduPilot SITL + Gazebo Harmonic + ROS 2 Humble | 🟡 In progress |
-| 1 | Fly and map indoors with lidar SLAM, GPS off (sim, then real F450) | ⚪ Next |
-| 2 | Fuse GPS and SLAM: switch between them without drifting | ⚪ Planned |
-| 3 | See in darkness and smoke: thermal camera, later mmWave radar | ⚪ Planned |
-
-📰 **Latest update (Dec 2026):** simulator running in a Ubuntu 22.04 container, F450 modelled in Gazebo; collecting parts for the real drone. 📝 Writing a 6-part blog series about the build.
-
-👉 **[See the project](https://github.com/vijayvinod15-byte/slam-quad)**
+`Phase 0 of 3` ▓▓▓░░░░░░░ simulation stack (ArduPilot + Gazebo + ROS 2)<br>
+📰 *Dec 2026:* simulator running, F450 modelled in Gazebo, parts on the way.
 
 ### 🔭 I'm also working on
 
@@ -66,13 +50,20 @@ GPS can be jammed, blocked by buildings or simply missing underground and indoor
 
 C++ · Docker · Linux (Ubuntu) · SLAM · Kalman filters & sensor fusion · German 🇩🇪
 
-### 🛠️ Tools & technologies
+### 🧩 Who I am as an engineer
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,ros,matlab,arduino,raspberrypi,linux,git,github,docker,vscode&theme=dark" alt="Skills" />
-</p>
+> **I bridge hardware and software:** I can design a part in CAD, wire and program the electronics, and write the robotics software that makes the whole system move, then prove it in simulation before it's built.
 
-SolidWorks · Ansys FEA · Gazebo · URDF · Simulink · Google Colab
+| | Skill area | What I do | Tools |
+|:---:|---|---|---|
+| 🤖 | **Robotics & autonomy** | Robot modelling, simulation, autonomous drone navigation | <img src="https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white"/> <img src="https://img.shields.io/badge/Gazebo-FF6F00?style=flat-square"/> <img src="https://img.shields.io/badge/URDF-4B8BBE?style=flat-square"/> <img src="https://img.shields.io/badge/ArduPilot-0B7FC7?style=flat-square"/> |
+| 🧭 | **Sensors & sensor fusion** | IMU data analysis, Kalman filters, SLAM | <img src="https://img.shields.io/badge/IMU-555555?style=flat-square"/> <img src="https://img.shields.io/badge/Kalman%20filter-555555?style=flat-square"/> <img src="https://img.shields.io/badge/Lidar%20SLAM-555555?style=flat-square"/> |
+| 🔌 | **Embedded systems** | Microcontroller firmware, sensor monitoring, on-board computers | <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/> <img src="https://img.shields.io/badge/Arduino%20%2F%20AVR-00878F?style=flat-square&logo=arduino&logoColor=white"/> <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white"/> <img src="https://img.shields.io/badge/Pixhawk-333333?style=flat-square"/> |
+| 💻 | **Programming** | Data processing, robotics code, scripting | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/> |
+| ⚙️ | **Mechanical design & analysis** | 3D CAD, FEA, topology optimization | <img src="https://img.shields.io/badge/SolidWorks-D52B1E?style=flat-square&logo=dassaultsystemes&logoColor=white"/> <img src="https://img.shields.io/badge/Onshape-1A4C8B?style=flat-square"/> <img src="https://img.shields.io/badge/Ansys-FFB71B?style=flat-square&logo=ansys&logoColor=black"/> |
+| 📈 | **Signal processing & modelling** | Filtering, feature extraction, classification | <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white"/> <img src="https://img.shields.io/badge/Simulink-E16737?style=flat-square"/> <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black"/> |
+| 🛠️ | **Dev tools** | Linux development, version control, containers | <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/> |
+| 🏭 | **Industry experience** | Aerospace transmission assembly (HAL), battery manufacturing firmware | ✈️ 🔋 |
 
 ### 📂 Projects
 
@@ -95,4 +86,4 @@ SolidWorks · Ansys FEA · Gazebo · URDF · Simulink · Google Colab
 
 ---
 
-<p align="center">💬 Open to <b>Werkstudent</b> and <b>Master's thesis</b> positions in IMU / sensor fusion, robotics and embedded systems.</p>
+<p align="center">💬 Open to <b>Werkstudent</b> and <b>Master's thesis</b> positions in drones, robotics, sensor fusion and embedded systems.</p>
